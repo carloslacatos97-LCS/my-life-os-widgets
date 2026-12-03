@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADHD & Self-Improvement</title>
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="https://peakflowspace.github.io/Notion-Widgets/style.css">
+
+</head>
+<body>
+    <div class="widget-container">
+        <!-- PeakFlowSpace™ title at the top -->
+        <div class="header">PeakFlowSpace™</div>
+
+        <!-- ADHD and Self-Improvement title -->
+        <div class="title">
+            <span><b>ADHD and</b></span> <span class="bold-italic">Self-Improvement</span>
+        </div>
+
+        <!-- Tip box -->
+        <div class="tip-box" id="tip-box">Loading...</div>
+
+        <!-- Button to load next tip -->
+        <button class="button" onclick="nextTip()">New Tip</button>
+    </div>
+
+    <script>
+        const tips = [
+            "<b>Big goals fail when they’re not broken down</b> 🎯. ADHD struggles with <b>long-term plans</b>—make it <b>trackable</b>.",
+            "<b>Daily routines need flexibility</b> 🔄. ADHD brains <b>resist rigid schedules</b>—design <b>routines with options</b>.",
+            "<b>Accountability keeps ADHD on track</b> 👥. Tell <b>someone your goal</b> for built-in motivation.",
+            "<b>If you forget to track progress, track effort instead</b> 🔥. Some days are about <b>just showing up</b>."
+        ];
+        
+        let currentTipIndex = 0;
+        
+        function nextTip() {
+            document.getElementById("tip-box").innerHTML = tips[currentTipIndex];
+            document.getElementById("tip-box").classList.add("show"); // Ensure fade-in effect
+            currentTipIndex = (currentTipIndex + 1) % tips.length;
+        }
+        
+        document.addEventListener("DOMContentLoaded", function() {
+            nextTip();
+        });
+    </script>
+</body>
+</html>
