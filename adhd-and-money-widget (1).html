@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADHD & Money</title>
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="https://peakflowspace.github.io/Notion-Widgets/style.css">
+
+</head>
+<body>
+    <div class="widget-container">
+        <!-- PeakFlowSpace™ title at the top -->
+        <div class="header">PeakFlowSpace™</div>
+
+        <!-- ADHD and Money title -->
+        <div class="title">
+            <span><b>ADHD and</b></span> <span class="bold-italic">Money</span>
+        </div>
+
+        <!-- Tip box -->
+        <div class="tip-box" id="tip-box">Loading...</div>
+
+        <!-- Button to load next tip -->
+        <button class="button" onclick="nextTip()">New Tip</button>
+    </div>
+
+    <script>
+        const tips = [
+            "Think <b>$5 a day</b> is nothing? That’s <b>$150 a month</b> 💰. Small daily spending adds up fast. Think in <b>monthly or yearly cost</b> before buying.",
+            "<b>Buy Now, Pay Later</b> is an <b>ADHD trap</b> ⚠️. It tricks your brain into thinking it costs <b>less than it does</b>—even when you <b>know better</b>. Always check the <b>full price</b> before clicking.",
+            "<b>Make saving automatic</b>, not a decision 💳. Set up a <b>payday auto-transfer</b> so you <b>never 'choose' to save</b>—it just happens.",
+            "<b>Cash-stuffing works</b> for ADHD brains 💵. If you physically <b>separate money</b> into labeled envelopes, you’re <b>less likely to spend impulsively</b>.",
+            "<b>Credit cards on your phone</b> = instant spending 📱. If it’s <b>out of reach</b>, you’ll <b>second-guess unnecessary buys</b>.",
+            "<b>Subscriptions silently drain ADHDers</b> 📅. Review your <b>bank transactions</b> and <b>cancel anything</b> you forgot you were paying for."
+        ];
+        
+        let currentTipIndex = 0;
+        
+        function nextTip() {
+            document.getElementById("tip-box").innerHTML = tips[currentTipIndex];
+            document.getElementById("tip-box").classList.add("show"); // Ensure fade-in effect
+            currentTipIndex = (currentTipIndex + 1) % tips.length;
+        }
+        
+        document.addEventListener("DOMContentLoaded", function() {
+            nextTip();
+        });
+    </script>
+</body>
+</html>
