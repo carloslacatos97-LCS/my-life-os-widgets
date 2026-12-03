@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADHD & Sleep</title>
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="https://peakflowspace.github.io/Notion-Widgets/style.css">
+
+</head>
+<body>
+    <div class="widget-container">
+        <!-- PeakFlowSpace™ title at the top -->
+        <div class="header">PeakFlowSpace™</div>
+
+        <!-- ADHD and Sleep title -->
+        <div class="title">
+            <span><b>ADHD and</b></span> <span class="bold-italic">Sleep</span>
+        </div>
+
+        <!-- Tip box -->
+        <div class="tip-box" id="tip-box">Loading...</div>
+
+        <!-- Button to load next tip -->
+        <button class="button" onclick="nextTip()">New Tip</button>
+    </div>
+
+    <script>
+        const tips = [
+            "<b>Scrolling before bed</b> is <b>dopamine-seeking</b> 📱. Your brain fights boredom. Try <b>audiobooks</b> or <b>brown noise</b> instead.",
+            "<b>Lunchtime coffee = midnight caffeine</b> ☕. Caffeine has a <b>quarter-life of 12 hours</b>. Switch to <b>decaf after lunch</b>.",
+            "<b>ADHDers wake up groggy</b> when sleep cycles are off ⏰. A <b>consistent wake-up time</b> resets your rhythm.",
+            "<b>Can’t shut off your brain at night?</b> 🤯 <b>Brain dump</b>. Write everything spinning in your head <b>before bed</b>."
+        ];
+        
+        let currentTipIndex = 0;
+        
+        function nextTip() {
+            document.getElementById("tip-box").innerHTML = tips[currentTipIndex];
+            document.getElementById("tip-box").classList.add("show"); // Ensure fade-in effect
+            currentTipIndex = (currentTipIndex + 1) % tips.length;
+        }
+        
+        document.addEventListener("DOMContentLoaded", function() {
+            nextTip();
+        });
+    </script>
+</body>
+</html>
