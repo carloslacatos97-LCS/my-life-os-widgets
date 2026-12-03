@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADHD & Productivity</title>
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="https://peakflowspace.github.io/Notion-Widgets/style.css">
+
+</head>
+<body>
+    <div class="widget-container">
+        <!-- PeakFlowSpace™ title at the top -->
+        <div class="header">PeakFlowSpace™</div>
+
+        <!-- ADHD and Productivity title -->
+        <div class="title">
+            <span><b>ADHD and</b></span> <span class="bold-italic">Productivity</span>
+        </div>
+
+        <!-- Tip box -->
+        <div class="tip-box" id="tip-box">Loading...</div>
+
+        <!-- Button to load next tip -->
+        <button class="button" onclick="nextTip()">New Tip</button>
+    </div>
+
+    <script>
+        const tips = [
+            "<b>Big tasks aren’t hard</b>—your brain just doesn’t know where to start 🏗️. <b>Break it down</b> until the first step feels easy.",
+            "<b>Your best work time isn’t 9 AM</b> ⏳. ADHD focus peaks at random—<b>track your natural energy spikes</b> to work smarter.",
+            "<b>Quick wins = motivation</b> ✅. Knock out <b>tiny tasks first</b> to trigger dopamine & build momentum.",
+            "<b>Visualizing progress works</b> 🎨. Use <b>colour-coded tasks & checklists</b> to stay engaged and on track.",
+            "<b>Perfectionism kills momentum</b> 🚧. Do a <b>bad job first</b>—fix it later. Just start!"
+        ];
+        
+        let currentTipIndex = 0;
+        
+        function nextTip() {
+            document.getElementById("tip-box").innerHTML = tips[currentTipIndex];
+            document.getElementById("tip-box").classList.add("show"); // Ensure fade-in effect
+            currentTipIndex = (currentTipIndex + 1) % tips.length;
+        }
+        
+        document.addEventListener("DOMContentLoaded", function() {
+            nextTip();
+        });
+    </script>
+</body>
+</html>
