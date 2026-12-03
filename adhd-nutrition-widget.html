@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADHD & Nutrition</title>
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="https://peakflowspace.github.io/Notion-Widgets/style.css">
+
+</head>
+<body>
+    <div class="widget-container">
+        <!-- PeakFlowSpace™ title at the top -->
+        <div class="header">PeakFlowSpace™</div>
+
+        <!-- ADHD and Nutrition title -->
+        <div class="title">
+            <span><b>ADHD and</b></span> <span class="bold-italic">Nutrition</span>
+        </div>
+
+        <!-- Tip box -->
+        <div class="tip-box" id="tip-box">Loading...</div>
+
+        <!-- Button to load next tip -->
+        <button class="button" onclick="nextTip()">New Tip</button>
+    </div>
+
+    <script>
+        const tips = [
+            "<b>ADHD brains chase dopamine</b> through food 🍭. Ultra-processed foods give a quick dopamine hit but <b>wreck focus later</b>.",
+            "<b>Decision fatigue</b> makes cooking feel impossible 🍽️. Pick <b>3-5 staple meals</b> and rotate them to remove daily choices.",
+            "<b>Batch-cook when you get the urge</b> 🍲. ADHD energy comes in waves—when motivation hits, <b>prep & freeze meals</b> for later.",
+            "<b>Your appetite is unreliable</b> ⏰. Not feeling hungry? Set a <b>meal reminder</b> anyway.",
+            "<b>Protein in the morning = better focus</b> 🥚. Protein balances dopamine & <b>prevents energy crashes</b>."
+        ];
+        
+        let currentTipIndex = 0;
+        
+        function nextTip() {
+            document.getElementById("tip-box").innerHTML = tips[currentTipIndex];
+            document.getElementById("tip-box").classList.add("show"); // Ensure fade-in effect
+            currentTipIndex = (currentTipIndex + 1) % tips.length;
+        }
+        
+        document.addEventListener("DOMContentLoaded", function() {
+            nextTip();
+        });
+    </script>
+</body>
+</html>
