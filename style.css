@@ -1,0 +1,109 @@
+/* Import the Roboto font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: transparent !important;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Widget Container */
+.widget-container {
+    background: #202020 !important;
+    padding: 9px; /* Increased left/right padding by 20% */
+    padding-bottom: 15px; /* Kept bottom padding */
+    border-radius: 8px;
+    width: 270px;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* PeakFlowSpace™ Title */
+.header {
+    font-size: 13px;
+    color: #379AD3; /* Blue */
+    font-weight: normal;
+    margin-bottom: 4px; /* Reduced space between title and quote */
+}
+
+/* ADHD and [Topic] Title */
+.title {
+    font-size: 18px;
+    color: #c73ce0; /* Pink */
+    font-weight: bold;
+    margin-bottom: 2px; /* Reduced space between title and quote */
+}
+
+.title span:first-child {
+    font-weight: bold;
+}
+
+.title span:last-child {
+    font-style: italic;
+}
+
+/* Fade-in Transition with Softer White */
+.tip-box {
+    background: transparent !important;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #D6D6D6 !important; /* Slightly softer white */
+    font-style: italic;
+    text-align: left;
+    white-space: normal;
+    line-height: 1.5;
+    word-wrap: break-word;
+    margin-bottom: 7px;
+    opacity: 0.3; /* Start dim */
+    transition: opacity 1.2s ease-in-out, color 1.2s ease-in-out;
+}
+
+/* Fully visible state (brighter but not pure white) */
+.tip-box.show {
+    opacity: 1;
+    color: #EAEAEA !important; /* Slightly off-white for readability */
+}
+
+
+
+/* Button */
+.button {
+    background: #9317a8;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.button:hover {
+    background: #7d5a85;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    border-left-color: #379AD3;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
